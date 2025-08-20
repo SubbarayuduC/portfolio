@@ -1,0 +1,45 @@
+/* Skill bars */
+.skill-container {
+    margin-bottom: 15px;
+}
+
+.skill-bar {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.skill-level {
+    height: 10px;
+    border-radius: 10px;
+    background-color: #4CAF50;
+}
+
+/* General styling */
+.st-emotion-cache-1v0mbdj img {
+    border-radius: 50%;
+    border: 3px solid #4CAF50;
+}
+
+.st-emotion-cache-1v0mbdj {
+    margin: 0 auto;
+}
+
+.stRadio>div {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.stRadio>div>label {
+    margin: 0 10px;
+}
+
+/* Project cards */
+.stContainer {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
